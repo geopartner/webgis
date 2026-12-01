@@ -158,7 +158,7 @@
         },
         {
             "type": "WMTS",
-            "url": "/api/dataforsyningen/orto_foraar_webm_DAF",
+            "url": "https://wmts.datafordeler.dk/GeoDanmarkOrto/orto_foraar_webm/1.0.0/WMTS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG&",
             "tileMatrixSet": "DFD_GoogleMapsCompatible",
             "layer": "orto_foraar_webm",
             "id": "ortofoto_foraar_wmts0",
