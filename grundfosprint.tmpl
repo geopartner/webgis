@@ -37,7 +37,31 @@
     }
 
     /* SIDE 2 - Signaturforklaring */
-	#legend {
+
+#legend-page {
+    position: relative !important;
+    margin: 0 !important;
+    padding: 20px;
+    box-sizing: border-box;
+
+    page-break-before: always !important;
+    break-before: page !important;
+
+    background-color: white;
+}
+
+/* Nulstil sideskift på selve legend */
+
+#legend {
+    position: relative !important;
+
+    page-break-before: auto !important;
+    break-before: auto !important;
+
+    margin: 0 !important;
+    background-color: white !important;
+}
+	#_legend {
 		position: relative !important;
 	
         page-break-before: always;
@@ -155,7 +179,7 @@ window.addEventListener('beforeprint', fitLegendToPage);
 <body onLoad="fitLegendToPage()">
 <!-- map -->
 <div id="pane1"
-     style="position: absolute; width: {{printWidth}}; height: {{printHeight}}; display: block; overflow: hidden; top: 30px; left:30px; border: 1px solid black">
+     style="width: {{printWidth}}; height: {{printHeight}}; display: block; overflow: hidden; top: 30px; left:30px; border: 1px solid black">
     <div id="container1"
          style="position: relative; width: 200%; height: 200%; left:-50%; top:-50%; display: inline-block;">
         <div id="map"></div>
