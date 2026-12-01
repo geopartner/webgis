@@ -37,117 +37,116 @@
     }
 
     /* SIDE 2 - Signaturforklaring */
-    #legend-page {
-        position: relative;
-        page-break-before: always;
-        break-before: page;
-        box-sizing: border-box;
-        padding: 20px;
-        overflow: hidden;
-        background-color: white;
-    }
-
-    /* Dynamisk kolonneinddeling */
-    #legend {
-        position: relative !important;
-        top: auto !important;
-        bottom: auto !important;
-        left: auto !important;
-        right: auto !important;
-
-        width: 100% !important;
-        height: auto !important;
-        max-height: none !important;
-        box-sizing: border-box;
-        overflow: visible !important;
-
-        column-width: 250px;
-        column-count: auto;
-        column-gap: 30px;
-        column-fill: balance;
-        column-rule: 1px solid #dddddd;
-
-        font-family: Arial, sans-serif;
-        font-size: 11pt;
-        line-height: 1.4;
-
-        transform-origin: top left;
-        box-shadow: none !important;
-        background-color: white;
-    }
-
-    /* Overskrift på tværs af kolonner */
-    #legend > b {
-        display: block;
-        column-span: all;
-        font-size: 18pt;
-        padding-bottom: 10px;
-        margin-bottom: 20px;
-        border-bottom: 1px solid #cccccc;
-    }
-
-    /* Undgå opdeling af signaturgrupper */
-    #legend > div,
-    #legend > table,
-    #legend tr,
-    #legend li {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-
-    /* Luft mellem signaturgrupper */
-    #legend > div {
-        margin-bottom: 12px;
-    }
-
-    /* Bevar farver ved PDF-generering */
-    #legend {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-    }
+	#legend {
+		position: relative !important;
+	
+		top: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		right: auto !important;
+	
+		width: 100% !important;
+		height: auto !important;
+		max-height: none !important;
+	
+		box-sizing: border-box;
+		overflow: visible !important;
+	
+		column-width: 250px;
+		column-count: auto;
+		column-gap: 30px;
+		column-fill: balance;
+		column-rule: 1px solid #dddddd;
+	
+		font-family: Arial, sans-serif;
+		font-size: 11pt;
+		line-height: 1.4;
+	
+		transform: none !important;
+		-webkit-transform: none !important;
+	
+		zoom: 1;
+	
+		box-shadow: none !important;
+	
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+	
+	#legend > b {
+		display: block;
+		column-span: all;
+		font-size: 18pt;
+		margin-bottom: 15px;
+	}
+	
+	#legend tr,
+	#legend li {
+		break-inside: avoid;
+	}
 
 </style>
 <script>
 	function fitLegendToPage() {
-        const page = document.getElementById('legend-page');
-        const legend = document.getElementById('legend');
 
-        if (!page || !legend || page.clientWidth === 0) {
-            return;
-        }
+    const page = document.getElementById('legend-page');
+    const legend = document.getElementById('legend');
 
-        // Nulstil tidligere skalering
-        legend.style.transform = 'none';
+    if (!page || !legend || page.clientWidth === 0) {
+        return;
+    }
 
-        const style = getComputedStyle(page);
+    const style = getComputedStyle(page);
 
-        // Beregn disponibel bredde
-        const availableWidth =
-            page.clientWidth
-            - parseFloat(style.paddingLeft)
-            - parseFloat(style.paddingRight);
+    const availableWidth =
+        page.clientWidth
+        - parseFloat(style.paddingLeft)
+        - parseFloat(style.paddingRight);
 
-        // Beregn disponibel højde
-        const availableHeight =
-            page.clientHeight
-            - parseFloat(style.paddingTop)
-            - parseFloat(style.paddingBottom);
+    const availableHeight =
+        page.clientHeight
+        - parseFloat(style.paddingTop)
+        - parseFloat(style.paddingBottom)
+        - 5;
 
-        // Beregn nødvendig skalering
-        const scale = Math.min(
-            availableWidth / legend.scrollWidth,
-            availableHeight / legend.scrollHeight,
-            1
+    let scale = 1;
+
+    legend.style.zoom = scale;
+
+    // Reducer størrelsen, indtil indholdet passer
+    for (let i = 0; i < 150; i++) {
+
+        legend.style.zoom = scale;
+
+        const rect = legend.getBoundingClientRect();
+
+        const actualHeight = Math.max(
+            rect.height,
+            legend.scrollHeight * scale
         );
 
-        // Skalér signaturforklaringen
-        legend.style.transform = `scale(${scale})`;
-        legend.style.transformOrigin = 'top left';
+        const actualWidth = Math.max(
+            rect.width,
+            legend.scrollWidth * scale
+        );
 
-        console.log('Legend scale:', scale);
+        if (
+            actualHeight <= availableHeight &&
+            actualWidth <= availableWidth
+        ) {
+            break;
+        }
 
+        scale *= 0.98;
     }
-    window.addEventListener('beforeprint', fitLegendToPage);
+
+    console.log('Legend scale:', scale);
+    console.log('Legend height:', legend.getBoundingClientRect().height);
+    console.log('Available height:', availableHeight);
+
+}
+
+window.addEventListener('beforeprint', fitLegendToPage);
 </script>
 
 <body onLoad="fitLegendToPage()">
