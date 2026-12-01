@@ -37,11 +37,29 @@
     }
 
     /* SIDE 2 - Signaturforklaring */
+@page legendSheet {
+
+    margin: 20mm 10mm 10mm 10mm;
+
+    @top-left {
+        content: "Signaturforklaring";
+        font-family: Arial, sans-serif;
+        font-size: 16pt;
+        font-weight: bold;
+        color: #333333;
+        vertical-align: middle;
+        border-bottom: 1px solid #cccccc;
+    }
+}
+
+/* Container */
 
 #legend-page {
+    page: legendSheet;
+
     position: relative !important;
     margin: 0 !important;
-    padding: 20px;
+    padding: 10px;
     box-sizing: border-box;
 
     page-break-before: always !important;
@@ -50,57 +68,48 @@
     background-color: white;
 }
 
-/* Nulstil sideskift på selve legend */
-	#legend {
-		position: relative !important;
-	
-        page-break-before: always;
-        break-before: page;
+/* Signaturforklaring */
 
-		top: auto !important;
-		bottom: auto !important;
-		left: auto !important;
-		right: auto !important;
-	
-		width: 100% !important;
-		height: auto !important;
-		max-height: none !important;
-	
-		box-sizing: border-box;
-		overflow: visible !important;
-	
-		column-width: 250px;
-		column-count: auto;
-		column-gap: 30px;
-		column-fill: balance;
-		column-rule: 1px solid #dddddd;
-	
-		font-family: Arial, sans-serif;
-		font-size: 11pt;
-		line-height: 1.4;
-	
-		transform: none !important;
-		-webkit-transform: none !important;
-	
-		zoom: 1;
-	
-		box-shadow: none !important;
-	
-		-webkit-print-color-adjust: exact;
-		print-color-adjust: exact;
-	}
-	
-	#legend > b {
-		display: block;
-		column-span: all;
-		font-size: 18pt;
-		margin-bottom: 15px;
-	}
-	
-	#legend tr,
-	#legend li {
-		break-inside: avoid;
-	}
+#legend {
+    position: relative !important;
+
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+
+    box-sizing: border-box;
+    overflow: visible !important;
+
+    column-width: 250px;
+    column-count: auto;
+    column-gap: 35px;
+    column-fill: balance;
+    column-rule: 1px solid #dddddd;
+
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.4;
+
+    transform: none !important;
+    -webkit-transform: none !important;
+
+    zoom: 1;
+
+    box-shadow: none !important;
+
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+#legend tr,
+#legend li {
+    break-inside: avoid;
+}
 
 </style>
 <script>
@@ -241,11 +250,11 @@ window.addEventListener('beforeprint', fitLegendToPage);
 	</div>
 </div>
 <div id="legend-page"
-	 style="width: {{printWidth}};
-			height: {{printHeight}};
-			display: {{_showLegend}};">
-	<div id="legend" class="legend">
-		<b>Signaturforklaring</b>
-	</div>
+     style="width: calc({{printWidth}} - 20mm);
+            height: calc({{printHeight}} - 30mm);
+            display: {{_showLegend}};">
+
+    <div id="legend" class="legend"></div>
+
 </div>
 </body>
