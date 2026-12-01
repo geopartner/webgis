@@ -177,7 +177,7 @@
         },
         {
             "type": "WMTS",
-            "url": "/api/dataforsyningen/orto_foraar_webm_DAF",
+            "url": "https://wmts.datafordeler.dk/GeoDanmarkOrto/orto_foraar_webm/1.0.0/WMTS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG&",
             "tileMatrixSet": "DFD_GoogleMapsCompatible",
             "layer": "orto_foraar_webm",
             "id": "ortofoto_foraar_wmts0",
@@ -205,7 +205,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2024_12_5cm"
             ],
@@ -220,7 +220,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2023_12_5cm"
             ],
@@ -235,7 +235,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2022_12_5cm"
             ],
@@ -250,7 +250,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2021_12_5cm"
             ],
@@ -265,7 +265,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2020_12_5cm"
             ],
@@ -280,7 +280,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2019_12_5cm"
             ],
@@ -295,7 +295,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2018_12_5cm"
             ],
@@ -310,7 +310,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2017_12_5cm"
             ],
@@ -325,7 +325,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2016_12_5cm"
             ],
@@ -340,7 +340,7 @@
         },
         {
             "type": "wms",
-            "url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
                 "geodanmark_2015_12_5cm"
             ],
