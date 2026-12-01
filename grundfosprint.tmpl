@@ -24,8 +24,15 @@
     }
 
       /* SIDE 1 - Kort */
-    #pane1 {
-        position: relative !important;
+	#pane1 {
+        position: absolute;
+        width: {{printWidth}};
+        height: {{printHeight}};
+        display: block;
+        overflow: hidden;
+        top: 30px;
+        left: 30px;
+        border: 1px solid black
         break-inside: avoid;
     }
 
