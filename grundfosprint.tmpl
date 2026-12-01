@@ -8,7 +8,7 @@
 		font-size: 10pt;
 	}
 
-	legend-text {
+	.legend-text {
 		font-size: 8pt;
 	}
 
@@ -44,7 +44,19 @@
 
         padding: 10px;
         background-color: white;
-        box-shadow: none;
+        box-shadow: none;'
+
+        column-width: 250px;
+        column-gap: 30px;
+        column-rule: 1px solid #dddddd;
+    }
+    #legend > b {
+        display: block;
+        column-span: all;
+        margin-bottom: 20px;
+    }
+    #legend > div {
+        break-inside: avoid;
     }
 </style>
 <body>
