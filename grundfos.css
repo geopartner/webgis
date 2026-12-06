@@ -12,6 +12,6 @@
 .gc2-add-feature {
     display: none;
 }
-.gc2-edit-tools {
-    display: none;
+button.gc2-add-feature[data-gc2-key="ler2.vandledning_brugsvand.the_geom"] {
+    display: none !important;
 }
