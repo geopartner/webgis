@@ -15,3 +15,7 @@
 .gc2-edit-tools {
     display: none;
 }
+.leaflet-interactive[stroke-dasharray="8 5"] {
+    stroke: #006666;
+    fill: #006666;
+}
