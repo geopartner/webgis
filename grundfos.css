@@ -6,3 +6,12 @@
 .leaflet-path-draggable {
     display: none;
 }
+.popup-delete-btn {
+    display: none;
+}
+.gc2-add-feature {
+    display: none;
+}
+.gc2-edit-tools {
+    display: none;
+}
