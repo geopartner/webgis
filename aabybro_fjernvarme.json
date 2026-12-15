@@ -1,6 +1,7 @@
 {
    "schemata": [
-    "ler2"
+    "ler2",
+	"lukkeliste"
    ],
   "brandName": "Aabybro Fjernvarme",
   "enabledPrints": [
@@ -34,11 +35,11 @@
 		"alarmkabel_distance": 100,
 		"alarmkabel_art": 2,
 		"alarmkabel": true,
-		"udpeg_layer": "ledningsplan_fjv.vw_alarmtraade",
+		"udpeg_layer": "ler2.alarmledning",
 		"layersOnStart": [
 			"ler2.termiskledning",
 			"ler2.alarmledning",
-			"ledningsplan_fjv.vw_alarmkomponent2"
+			"lukkeplan.vw_alarm_komponent"
 		],
 		"alarm_skab": {
 			"layer": "lukkeliste.vw_alarm_komponent",
