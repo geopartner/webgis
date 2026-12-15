@@ -15,7 +15,9 @@
         "drift_og_vedligehold",
         "deklarationer",        
         "geus_datahub",        
-        "puls_datahub"
+        "puls_datahub",
+		"lukkeliste",
+		"lukkeliste_varme"
     ],
 	"dateFormats": {
 	    "kort": "D MMMM - YYYY",
