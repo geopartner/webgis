@@ -53,7 +53,8 @@
 		"editor",
 		"coordinates",
 		"session",
-		"mapstatus"
+		"mapstatus",
+		"dandasxml"
 	],
 	"baseLayerGroups": [
 		{
