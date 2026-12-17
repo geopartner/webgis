@@ -1,7 +1,8 @@
 {
   "schemata": [
     "ler2",
-	"afsaetning"
+	"afsaetning",
+	"public"
   ],
   "brandName": "JN Data",
   "enabledExtensions": [
