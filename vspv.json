@@ -111,7 +111,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -143,7 +143,7 @@
             "maxNativeZoom": 22,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -153,7 +153,7 @@
                     }
                 },
 				{
-					"id": "public.mvw_vejnavne",
+					"id": "public.mvw_vejnavne@g20",
 					"db": "mapconnectbase",
 					"host": "https://mapgogc2.geopartner.dk",
 					"config": {
@@ -179,7 +179,7 @@
             },
 	"overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -201,7 +201,7 @@
             },
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -227,7 +227,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -253,7 +253,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -280,7 +280,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -307,7 +307,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -334,7 +334,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -361,7 +361,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -388,7 +388,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -415,7 +415,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -442,7 +442,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -469,7 +469,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -496,7 +496,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -523,7 +523,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -550,7 +550,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -577,7 +577,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -604,7 +604,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -631,7 +631,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
@@ -658,7 +658,7 @@
             "maxNativeZoom": 20,
             "overlays": [
                 {
-                    "id": "public.kommunegraense_inverteret",
+                    "id": "public.kommunegraense_inverteret@g20",
                     "db": "vspv",
                     "host": "https://mapgogc2.geopartner.dk",
                     "config": {
