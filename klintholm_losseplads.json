@@ -7,7 +7,7 @@
 		"drift",
 		"dhm"
 	],
-	"SRS": "EPSG:25832",
+	"crs": "EPSG:25832",
     "mode": 2,
   "activeLayers": [
 		"tag:DefaultOn"
