@@ -110,7 +110,7 @@
 			"maxNativeZoom": 20,
 			"overlays": [
 				{
-					"id": "public.mvw_adgangsadresser",
+					"id": "public.mvw_adgangsadresser@g20",
 					"db": "mapconnectbase",
 					"host": "https://mapgogc2.geopartner.dk",
 					"config": {
@@ -119,7 +119,7 @@
 					}
 				},
 				{
-					"id": "public.mvw_vejnavne",
+					"id": "public.mvw_vejnavne@g20",
 					"db": "mapconnectbase",
 					"host": "https://mapgogc2.geopartner.dk",
 					"config": {
