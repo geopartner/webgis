@@ -5,7 +5,8 @@
 		"fremmedledninger",
 		"ler2",
 		"drift",
-		"dhm"
+		"dhm",
+		"lokale_hoejdemodeller"
 	],
 	"_crs": "EPSG:25832",
     "mode": 2,
