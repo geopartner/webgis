@@ -51,6 +51,15 @@
     "cssFiles": [
         "agriteam_legendstyling.css"
     ],
+    "baseLayerGroups": [
+        {
+            "groupName": "GeoDanmark ortofoto forår",
+            "layers": [
+                "ortofoto_foraar_2018",
+                "ortofoto_foraar_2017"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

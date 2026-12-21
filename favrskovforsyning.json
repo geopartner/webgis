@@ -86,7 +86,7 @@
     },
     "baseLayerGroups": [
         {
-            "groupName": "Historiske luftfoto",
+            "groupName": "GeoDanmark ortofoto forår",
             "layers": [
                 "ortofoto_2019_foraar",
                 "jylland2010_foraar",
