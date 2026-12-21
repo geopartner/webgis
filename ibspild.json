@@ -54,6 +54,15 @@
         "username": "XMERXHKAVN",
         "password": "Geop1234!"
     },
+    "baseLayerGroups": [
+        {
+            "groupName": "Historiske luftfoto",
+            "layers": [
+                "Luftfoto_2018",
+                "Luftfoto_2015"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

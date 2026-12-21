@@ -91,6 +91,29 @@
         "upload",
         "directions"
     ],
+    "baseLayerGroups": [
+        {
+            "groupName": "Hexagon DDO ortofoto",
+            "layers": [
+                "DDO_land_2024",
+                "DDO_land_2022",
+                "DDO_land_2020",
+                "DDO_land_2016",
+                "DDO_land_2015",
+                "DDO_land_2014",
+                "DDO_land_2012",
+                "DDO_land_2010",
+                "DDO_land_2008",
+                "DDO_land_2006",
+                "DDO_land_2004",
+                "DDO_land_2002",
+                "DDO_land_1999",
+                "DDO_land_1995",
+                "DDO_land_1954",
+                "DDO_by_2018"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

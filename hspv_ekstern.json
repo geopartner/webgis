@@ -83,6 +83,7 @@
             ]
         }
     },
+    "baseLayerGroups": [],
     "baseLayers": [
         {
             "type": "wms",

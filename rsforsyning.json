@@ -210,6 +210,24 @@
     "cssFiles": [
         "video_full_width.css"
     ],
+    "baseLayerGroups": [
+        {
+            "groupName": "Historiske luftfoto",
+            "layers": [
+                "ortofoto_foraar_2026",
+                "ortofoto_foraar_2025",
+                "ortofoto_foraar_2024",
+                "ortofoto_foraar_2023",
+                "ortofoto_foraar_2022",
+                "ortofoto_foraar_2021",
+                "ortofoto_foraar_2020",
+                "ortofoto_foraar_2019",
+                "ortofoto_foraar_2018",
+                "ortofoto_foraar_2017",
+                "ortofoto_foraar_2016"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "id": "osm",

@@ -84,6 +84,17 @@
             "token": "4aacd5977eb46ca012c260ecb608c65c"
         }
     },
+    "baseLayerGroups": [
+        {
+            "groupName": "Historiske luftfoto",
+            "layers": [
+                "ortofoto_2019_foraar",
+                "jylland2010_foraar",
+                "jylland2007_foraar",
+                "jylland2004_foraar"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

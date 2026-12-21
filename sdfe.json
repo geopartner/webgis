@@ -1,6 +1,7 @@
 {
   "brandName": "SDFE",
   "aboutBox": "<p>Denne side indeholder lokale cachede lag</p>",
+  "baseLayerGroups": [],
   "baseLayers": [
   ]
 }

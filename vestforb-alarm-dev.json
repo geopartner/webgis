@@ -55,6 +55,7 @@
             "schema": "vf_graveassistent"
         }
     },
+    "baseLayerGroups": [],
     "baseLayers": [
         {
             "type": "wms",

@@ -32,6 +32,7 @@
 		"danish"
 	],
 	"enabledSearch": "danish",
+	"baseLayerGroups": [],
 	"baseLayers": [
 		{
 			"type": "wms",

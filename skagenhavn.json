@@ -23,6 +23,7 @@
 			]
 		}
 	},
+	"baseLayerGroups": [],
 	"baseLayers": [
 		{
 			"type": "wms",

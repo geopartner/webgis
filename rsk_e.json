@@ -42,6 +42,7 @@
             "token": "4aacd5977eb46ca012c260ecb608c65c"
         }
     },
+    "baseLayerGroups": [],
     "baseLayers": [
         {
             "inDrawer": true,
