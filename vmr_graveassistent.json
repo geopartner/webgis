@@ -121,6 +121,7 @@
     "username": "XMERXHKAVN",
     "password": "Geop1234!"
   },
+  "baseLayerGroups": [],
   "baseLayers": [
     {
       "id": "osm",

@@ -32,6 +32,15 @@
         }
     },
     "popupDraggable": true,
+    "baseLayerGroups": [
+        {
+            "groupName": "Historiske luftfoto",
+            "layers": [
+                "luftfotoserier.geodanmark_2018_12_5cm",
+                "luftfotoserier.geodanmark_2017_12_5cm"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

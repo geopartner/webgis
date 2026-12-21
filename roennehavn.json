@@ -9,6 +9,7 @@
 	"cssFiles": [
 		"css_editor-hide-delete-button.css"
 	],
+	"baseLayerGroups": [],
 	"baseLayers": [
 		{
 			"type": "wms",

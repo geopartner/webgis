@@ -54,6 +54,17 @@
 		"upload",
 		"editor"
 	],
+	"baseLayerGroups": [
+		{
+			"groupName": "Historiske luftfoto",
+			"layers": [
+				"Luftfoto_2019",
+				"Luftfoto_2018",
+				"Luftfoto_2017",
+				"Luftfoto_2016"
+			]
+		}
+	],
 	"baseLayers": [
 		{
 			"type": "wms",

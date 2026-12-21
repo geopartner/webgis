@@ -125,6 +125,24 @@
             "token": "4aacd5977eb46ca012c260ecb608c65c"
         }
     },
+    "baseLayerGroups": [
+        {
+            "groupName": "Historiske luftfoto",
+            "layers": [
+                "ortofoto_2026_foraar",
+                "ortofoto_2025_foraar",
+                "ortofoto_2024_foraar",
+                "ortofoto_2023_foraar",
+                "ortofoto_2022_foraar",
+                "ortofoto_2021_foraar",
+                "ortofoto_2020_foraar",
+                "ortofoto_2019_foraar",
+                "jylland2010_foraar",
+                "jylland2007_foraar",
+                "jylland2004_foraar"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

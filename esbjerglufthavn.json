@@ -42,6 +42,7 @@
 		"session",
 		"editor"
 	],
+	"baseLayerGroups": [],
 	"baseLayers": [
 		{
 			"type": "wms",

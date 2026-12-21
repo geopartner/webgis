@@ -36,6 +36,7 @@
 		"session",
 		"drift"
 	],
+	"baseLayerGroups": [],
 	"baseLayers": [
 		{
 			"type": "wms",
