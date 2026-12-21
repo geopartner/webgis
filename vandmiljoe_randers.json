@@ -1,4 +1,12 @@
 {
+  "baseLayerGroups": [
+    {
+      "groupName": "GeoDanmark ortofoto forår",
+      "layers": [
+        "ortofoto_foraar_2017"
+      ]
+    }
+  ],
   "baseLayers": [
       {"id":"dtkSkaermkort","name":"Skærmkort"},
       {"id":"dtkSkaermkortDaempet","name":"Skærmkort dæmpet"},

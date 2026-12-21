@@ -123,6 +123,33 @@
             ]
         }
 	],
+    "baseLayerGroups": [
+        {
+            "groupName": "GeoDanmark ortofoto forår",
+            "layers": [
+                "ortofoto_foraar_2023",
+                "ortofoto_foraar_2022",
+                "ortofoto_foraar_2021",
+                "ortofoto_foraar_2020",
+                "ortofoto_foraar_2019",
+                "ortofoto_foraar_2018",
+                "ortofoto_foraar_2017",
+                "ortofoto_foraar_2016",
+                "ortofoto_foraar_2015",
+                "sydkort_2012_10cm",
+                "jylland2005_40cm"
+            ]
+        },
+        {
+            "groupName": "GeoDanmark ortofoto sommer",
+            "layers": [
+                "orto_sommer_2008",
+                "orto_sommer_2005",
+                "orto_sommer_2002",
+                "orto_sommer_1999"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",

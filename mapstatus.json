@@ -58,8 +58,9 @@
 	],
 	"baseLayerGroups": [
 		{
-			"groupName": "Historiske luftfoto 2015-2025",
+			"groupName": "GeoDanmark ortofoto forår",
 			"layers": [
+				"ortofoto_foraar_2026",
 				"ortofoto_foraar_2025",
 				"ortofoto_foraar_2024",
 				"ortofoto_foraar_2023",
@@ -165,6 +166,21 @@
 					}
 				}
 			]
+		},
+		{
+			"type": "wms",
+			"url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+			"layers": [
+				"geodanmark_2026_12_5cm"
+			],
+			"id": "ortofoto_foraar_2026",
+			"name": "GeoDanmark ortofoto forår (2026)",
+			"description": "Ortofoto forår fra Dataforsyningen",
+			"attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+			"abstract": "<p>Ortofoto forår, nyeste ortofoto, midlertidig ikke kvalitetskontrolleret udgave</p><p>Copyright: Klimadatastyrelsen og Danske kommuner.</p><p>Baggrundskortet må frit anvendes, men følgende skal angives 'Indeholder data fra Klimadatastyrelsen.'. </p><br>",
+			"minZoom": 4,
+			"maxZoom": 22,
+			"maxNativeZoom": 20
 		},
 		{
 			"type": "wms",

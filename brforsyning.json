@@ -63,6 +63,19 @@
             ]
         }
     },
+    "baseLayerGroups": [
+        {
+            "groupName": "GeoDanmark ortofoto forår",
+            "layers": [
+                "ortofoto_foraar_2021",
+                "ortofoto_foraar_2020",
+                "ortofoto_foraar_2019",
+                "ortofoto_foraar_2018",
+                "ortofoto_foraar_2017",
+                "ortofoto_foraar_2016"
+            ]
+        }
+    ],
     "baseLayers": [
         {
             "type": "wms",
