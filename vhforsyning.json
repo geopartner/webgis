@@ -172,6 +172,111 @@
             "_url": "/api/dataforsyningen/orto_foraar_DAF",
             "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
             "layers": [
+                "geodanmark_2026_12_5cm"
+            ],
+            "id": "ortofoto_2026_foraar",
+            "name": "GeoDanmark ortofoto forår (2026)",
+            "description": "Ortofoto forår 2026 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2026_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2025_12_5cm"
+            ],
+            "id": "ortofoto_2025_foraar",
+            "name": "GeoDanmark ortofoto forår (2025)",
+            "description": "Ortofoto forår 2025 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2025_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2024_12_5cm"
+            ],
+            "id": "ortofoto_2024_foraar",
+            "name": "GeoDanmark ortofoto forår (2024)",
+            "description": "Ortofoto forår 2024 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2024_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2023_12_5cm"
+            ],
+            "id": "ortofoto_2023_foraar",
+            "name": "GeoDanmark ortofoto forår (2023)",
+            "description": "Ortofoto forår 2023 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2023_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2022_12_5cm"
+            ],
+            "id": "ortofoto_2022_foraar",
+            "name": "GeoDanmark ortofoto forår (2022)",
+            "description": "Ortofoto forår 2022 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2022_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2021_12_5cm"
+            ],
+            "id": "ortofoto_2021_foraar",
+            "name": "GeoDanmark ortofoto forår (2021)",
+            "description": "Ortofoto forår 2021 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2021_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
+                "geodanmark_2020_12_5cm"
+            ],
+            "id": "ortofoto_2020_foraar",
+            "name": "GeoDanmark ortofoto forår (2020)",
+            "description": "Ortofoto forår 2020 fra GeoDanmark",
+            "attribution": "&copy; Klimadatastyrelsen og Danske kommuner.",
+            "abstract": "<p>Ortofoto forår, ældre udgave fra GeoDanmark.</p><p>&copy; Klimadatastyrelsen og Danske kommuner.</p><p>Ortofotoet viser følgende temaer:<br><ul><li>geodanmark_2020_12_5cm</li></ul></p><br>",
+            "maxZoom": 22,
+            "maxNativeZoom": 20
+        },
+        {
+            "type": "wms",
+            "_url": "/api/dataforsyningen/orto_foraar_DAF",
+            "url": "https://wms.datafordeler.dk/GeoDanmarkOrto/orto_foraar/1.0.0/WMS?apikey=aRNjOGKemYZwZrLUyB9MEtUqy28FhnECQfLSqhfAya5witwTxnoojb5DvmMUgjrHZuEnVPgwnftJYbjzDv8pynI07s78TSbKG",
+            "layers": [
                 "geodanmark_2019_12_5cm"
             ],
             "id": "ortofoto_2019_foraar",
